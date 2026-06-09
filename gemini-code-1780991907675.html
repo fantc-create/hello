@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="zh-HK">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>動物/植物日常護理表</title>
+    <style>
+        body {
+            font-family: "Microsoft JhengHei", "PingFang HK", "Helvetica Neue", Helvetica, Arial, sans-serif;
+            background-color: #f9f9f9;
+            color: #333;
+            line-height: 1.6;
+            padding: 20px;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background-color: #fff;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+        .header-info {
+            display: flex;
+            gap: 40px;
+            margin-bottom: 30px;
+            font-size: 1.1em;
+        }
+        .header-info label {
+            font-weight: bold;
+        }
+        .header-info input[type="text"], 
+        .header-info input[type="date"] {
+            border: none;
+            border-bottom: 1px solid #333;
+            padding: 5px;
+            font-size: 1em;
+            outline: none;
+            width: 200px;
+            font-family: inherit;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+        th, td {
+            text-align: left;
+            padding: 15px 10px;
+            vertical-align: top;
+            border-bottom: 1px solid #eee;
+        }
+        th {
+            font-weight: bold;
+            color: #555;
+            white-space: nowrap;
+        }
+        tr:hover {
+            background-color: #f5f5f5;
+        }
+        .checkbox-label {
+            display: block;
+            margin-bottom: 8px;
+            cursor: pointer;
+        }
+        .checkbox-label input[type="checkbox"] {
+            margin-right: 8px;
+            cursor: pointer;
+            transform: scale(1.2);
+        }
+        .not-applicable {
+            color: #888;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="header-info">
+        <div>
+            <label for="studentName">負責學生：</label>
+            <input type="text" id="studentName" name="studentName">
+        </div>
+        <div>
+            <label for="date">日期：</label>
+            <input type="date" id="date" name="date">
+        </div>
+    </div>
+
+    <table>
+        <thead>
+            <tr>
+                <th>動物/植物</th>
+                <th>餵食</th>
+                <th>每日保濕/更換飲用水</th>
+                <th>排便與脫皮</th>
+                <th>離開前確認鎖缸</th>
+                <th>磅重</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td><strong>蟋蟀</strong></td>
+                <td>
+                    <label class="checkbox-label"><input type="checkbox"> 飼料</label>
+                </td>
+                <td class="not-applicable">不適用</td>
+                <td>
+                    <label class="checkbox-label"><input type="checkbox"> 清理排泄物</label>
+                </td>
+                <td class="not-applicable">不適用</td>
+                <td class="not-applicable">不適用</td>
+            </tr>
+
+            <tr>
+                <td><strong>高冠變色龍</strong></td>
+                <td>
+                    <label class="checkbox-label"><input type="checkbox"> 蟋蟀</label>
+                </td>
+                <td>
+                    <label class="checkbox-label"><input type="checkbox"> 噴水</label>
+                </td>
+                <td>
+                    <label class="checkbox-label"><input type="checkbox"> 清理排泄物</label>
+                    <label class="checkbox-label"><input type="checkbox"> 脫皮保濕</label>
+                </td>
+                <td>
+                    <label class="checkbox-label"><input type="checkbox"> 確認鎖缸</label>
+                </td>
+                <td>
+                    <label class="checkbox-label"><input type="checkbox"> 每 2 星期磅重</label>
+                </td>
+            </tr>
+
+            <tr>
+                <td><strong>球蟒</strong></td>
+                <td>
+                    <label class="checkbox-label"><input type="checkbox"> 乳鼠(每 2 週)</label>
+                </td>
+                <td>
+                    <label class="checkbox-label"><input type="checkbox"> 噴水</label>
+                    <label class="checkbox-label"><input type="checkbox"> 更換飲用水</label>
+                </td>
+                <td>
+                    <label class="checkbox-label"><input type="checkbox"> 清理排泄物</label>
+                    <label class="checkbox-label"><input type="checkbox"> 脫皮保濕</label>
+                </td>
+                <td>
+                    <label class="checkbox-label"><input type="checkbox"> 確認鎖缸</label>
+                </td>
+                <td>
+                    <label class="checkbox-label"><input type="checkbox"> 每 2 星期磅重</label>
+                </td>
+            </tr>
+
+            <tr>
+                <td><strong>睫角守宮</strong></td>
+                <td>
+                    <label class="checkbox-label"><input type="checkbox"> 蟋蟀</label>
+                </td>
+                <td>
+                    <label class="checkbox-label"><input type="checkbox"> 噴水</label>
+                    <label class="checkbox-label"><input type="checkbox"> 更換飲用水</label>
+                </td>
+                <td>
+                    <label class="checkbox-label"><input type="checkbox"> 清理排泄物</label>
+                </td>
+                <td>
+                    <label class="checkbox-label"><input type="checkbox"> 確認鎖缸</label>
+                </td>
+                <td>
+                    <label class="checkbox-label"><input type="checkbox"> 每 2 星期磅重</label>
+                </td>
+            </tr>
+
+            <tr>
+                <td><strong>眼斑水龜</strong></td>
+                <td>
+                    <label class="checkbox-label"><input type="checkbox"> 龜糧飼料</label>
+                </td>
+                <td>
+                    <label class="checkbox-label"><input type="checkbox"> 加水至櫃底指定刻度</label>
+                </td>
+                <td>
+                    <label class="checkbox-label"><input type="checkbox"> 清理排泄物</label>
+                </td>
+                <td>
+                    <label class="checkbox-label"><input type="checkbox"> 確認鎖缸</label>
+                </td>
+                <td>
+                    <label class="checkbox-label"><input type="checkbox"> 每 2 星期磅重</label>
+                </td>
+            </tr>
+
+            <tr>
+                <td><strong>鬆獅蜥</strong></td>
+                <td>
+                    <label class="checkbox-label"><input type="checkbox"> 蟋蟀</label>
+                    <label class="checkbox-label"><input type="checkbox"> 新鮮蔬菜</label>
+                </td>
+                <td>
+                    <label class="checkbox-label"><input type="checkbox"> 浸泡 15-30 分鐘(每週 2 次)</label>
+                </td>
+                <td>
+                    <label class="checkbox-label"><input type="checkbox"> 清理排泄物</label>
+                    <label class="checkbox-label"><input type="checkbox"> 脫皮保濕</label>
+                </td>
+                <td>
+                    <label class="checkbox-label"><input type="checkbox"> 確認鎖缸</label>
+                </td>
+                <td>
+                    <label class="checkbox-label"><input type="checkbox"> 每 2 星期磅重</label>
+                </td>
+            </tr>
+
+            <tr>
+                <td><strong>紅腿象龜</strong></td>
+                <td>
+                    <label class="checkbox-label"><input type="checkbox"> 新鮮蔬菜</label>
+                    <label class="checkbox-label"><input type="checkbox"> 水果</label>
+                </td>
+                <td>
+                    <label class="checkbox-label"><input type="checkbox"> 浸泡 15-30 分鐘(每週 2 次)</label>
+                    <label class="checkbox-label"><input type="checkbox"> 大水盆要有水</label>
+                </td>
+                <td>
+                    <label class="checkbox-label"><input type="checkbox"> 清理排泄物</label>
+                </td>
+                <td>
+                    <label class="checkbox-label"><input type="checkbox"> 確認鎖缸</label>
+                </td>
+                <td>
+                    <label class="checkbox-label"><input type="checkbox"> 每 2 星期磅重</label>
+                </td>
+            </tr>
+
+            <tr>
+                <td><strong>環境植物</strong></td>
+                <td class="not-applicable">不適用</td>
+                <td>
+                    <label class="checkbox-label"><input type="checkbox"> 全株噴水保濕(每日)</label>
+                </td>
+                <td class="not-applicable">不適用</td>
+                <td class="not-applicable">不適用</td>
+                <td class="not-applicable">不適用</td>
+            </tr>
+        </tbody>
+    </table>
+</div>
+
+</body>
+</html>
